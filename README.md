@@ -1,7 +1,5 @@
 # 🐤 Pipoca: Aventura no Jardim
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=rounded&color=0:14532D,100:0D1117&height=160&section=header&text=Pipoca%20%7C%20Aventura%20no%20Jardim&fontSize=30&fontColor=FFFFFF&animation=fadeIn](https://capsule-render.vercel.app/api?type=rounded\&color=0:14532D,100:0D1117\&height=160\&section=header\&text=Pipoca%20%7C%20Aventura%20no%20Jardim\&fontSize=30\&fontColor=FFFFFF\&animation=fadeIn)" width="100%" /> \</p>
-
 \<p align="center">   \<strong>Uma pequena aventura, muitos desafios e um jardim cheio de obstáculos!\</strong> \</p>
 
 ## 🇧🇷 Português
