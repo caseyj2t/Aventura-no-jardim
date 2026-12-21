@@ -1,6 +1,6 @@
 # 🐤 Pipoca: Aventura no Jardim
 
-\<p align="center">   \<strong>Uma pequena aventura, muitos desafios e um jardim cheio de obstáculos!\</strong> \</p>
+Uma pequena aventura, muitos desafios e um jardim cheio de obstáculos!
 
 ## 🇧🇷 Português
 
@@ -80,4 +80,4 @@ Build a simple and enjoyable browser game while exploring web development, user 
 
 ---
 
-\<p align="center">   Developed by \<a href="[https://github.com/caseyj2t](https://github.com/caseyj2t)">Kerlon Pereira\</a> \</p>
+Developed by https://github.com/caseyj2t
